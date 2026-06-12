@@ -72,7 +72,7 @@ jobs:
           TARGET_BINARY=""
           cd ..
           # Priority 1: Check standard Linux file extensions or common game engines (Godot/Unity/Love2D)
-          FOUND_FILE=$(find ./"$REPO_NAME" -type f \( -name "*.x86_64" -o -name "*.x86" -o -name "*.bin" -o -name "*.appimage" -o -name "linux-wrapper" \) -print -quit)
+          FOUND_FILE=$(find ./"$REPO_NAME" -type f \( -name "*.x86_64" -o -name "*.x86" -o -name "*.appimage" -o -name "linux-wrapper" \) -print -quit)
           
           # Priority 2: Fallback to inspecting file headers via 'file' utility for native Linux ELF binaries
           if [ -z "$FOUND_FILE" ]; then
